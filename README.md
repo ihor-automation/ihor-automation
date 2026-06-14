@@ -1,16 +1,16 @@
-## Hi there 👋
+## Hi, I'm Ihor 👋
 
-<!--
-**ihor-automation/ihor-automation** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build **AI chatbots and workflow automations** that take repetitive work off small businesses — answering FAQs, capturing leads, and syncing data into the tools they already use.
 
-Here are some ideas to get you started:
+🔧 **Stack:** n8n · Botpress · OpenAI · JavaScript · Git
+💼 **Background:** sales & marketing — so I build automations that convert, not just "work"
+📍 Athens, Greece · open to freelance & junior AI automation roles
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I'm building
+- AI assistants for Telegram & WhatsApp (FAQ + booking + lead capture)
+- n8n automations connecting AI, messaging, and CRMs/Sheets
+- *(more projects coming soon)*
+
+### Let's talk
+- 💬 Fiverr: [твоє посилання]
+- 📧 [твій email]
