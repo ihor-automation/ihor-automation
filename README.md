@@ -12,5 +12,5 @@ I build **AI chatbots and workflow automations** that take repetitive work off s
 - *(more projects coming soon)*
 
 ### Let's talk
-- 💬 Fiverr: [твоє посилання]
-- 📧 [твій email]
+- 💬 https://www.fiverr.com/s/ljagLvg
+- 📧 pidhainyi.automation@gmail.com
